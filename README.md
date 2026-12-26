@@ -13,21 +13,19 @@ effective policy. The runtime options relax some container protections; see
 [VS Code's documentation](https://code.visualstudio.com/docs/agents/run/agent-sandboxing#_use-sandboxing-in-dev-containers)
 for details. Do not mount the host Docker socket into the container.
 
-To try it before publishing, copy `src/copilot-sandbox` into the consuming
-project's `.devcontainer/features/copilot-sandbox` directory and reference it:
+Reference the Feature in `devcontainer.json`:
 
 ```json
 {
   "features": {
-    "./features/copilot-sandbox": {}
+    "ghcr.io/anthonymastrean/devcontainer-features/copilot-sandbox:0.1.0": {}
   }
 }
 ```
 
-The relative path is resolved from the directory containing `devcontainer.json`.
-To share the Feature without copying it, publish it to an OCI registry with the
-[Dev Container CLI](https://github.com/devcontainers/cli) and use the resulting
-registry reference. This repository does not publish automatically.
+Public packages can be downloaded without registry credentials. GitHub Actions
+publishes the Feature to GHCR when the **Publish Features** workflow is run
+manually. Update the Feature version before publishing a new release.
 
 ## Test
 
