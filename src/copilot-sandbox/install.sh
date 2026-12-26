@@ -8,5 +8,5 @@ fi
 
 apt-get update
 DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-    bubblewrap iptables slirp4netns util-linux
+    bubblewrap iproute2 iptables slirp4netns util-linux
 rm -rf /var/lib/apt/lists/*

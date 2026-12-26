@@ -2,7 +2,7 @@
 
 ## Copilot sandbox prerequisites
 
-This Feature installs `bubblewrap`, `slirp4netns`, `util-linux`, and `iptables`
+This Feature installs `bubblewrap`, `slirp4netns`, `util-linux`, `iproute2`, and `iptables`
 on Debian- and Ubuntu-based Dev Container images. It has no dependency on Node.js
 or media tools.
 
@@ -18,7 +18,7 @@ Reference the Feature in `devcontainer.json`:
 ```json
 {
   "features": {
-    "ghcr.io/anthonymastrean/devcontainer-features/copilot-sandbox:0.1.0": {}
+    "ghcr.io/anthonymastrean/devcontainer-features/copilot-sandbox:0.1.1": {}
   }
 }
 ```
