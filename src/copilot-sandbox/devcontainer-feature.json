@@ -1,0 +1,6 @@
+{
+  "id": "copilot-sandbox",
+  "version": "0.1.0",
+  "name": "Copilot sandbox prerequisites",
+  "description": "Installs Linux packages required by VS Code Copilot agent sandboxing on Debian and Ubuntu."
+}
